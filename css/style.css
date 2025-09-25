@@ -1,0 +1,355 @@
+/* CSS VARIABLES */
+:root {
+  --accent: #4A90E2;
+  --accent-dark: #357ABD;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text-dark: #2c3e50;
+  --text-light: #64748b;
+}
+
+/* GLOBAL STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -webkit-system-font, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+/* HEADER STYLES */
+.site-header,
+header {
+  background: var(--accent);
+  color: #fff;
+  padding: 16px 0;
+}
+
+.header-container {
+  overflow: hidden; 
+}
+
+.header-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.header-title,
+.header-title-small {
+  float: left;
+}
+
+nav {
+  float: right;
+}
+
+nav::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.header-title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.header-title-small {
+  margin: 0;
+  font-size: 18px;
+}
+
+.accent-text {
+  color: var(--accent);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  float: left;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 10px auto;
+  color: var(--text-light);
+  font-size: 1.05em;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  margin-top: 14px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--accent-dark);
+}
+
+/* SOCIAL LINKS */
+.social {
+  margin-top: 18px;
+}
+
+.social a {
+  display: inline-block;
+  margin: 0 8px;
+  font-size: 20px;
+  color: var(--accent);
+  background: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-decoration: none;
+}
+
+.social a:hover {
+  transform: translateY(-4px);
+}
+
+/* CARS */
+.card,
+.info-card {
+  background: var(--card);
+  margin: 40px auto;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+  max-width: 800px;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.info-card h3,
+.card h3 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+/* SKILLS SECTION */
+.skill {
+  margin-bottom: 12px;
+}
+
+.skill-header {
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.skill-header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.skill-header strong {
+  float: left;
+  font-weight: 600;
+}
+
+.skill-header span {
+  float: right;
+}
+
+.skill .bar {
+  background: #e6eef7;
+  border-radius: 8px;
+  height: 18px;
+  overflow: hidden;
+}
+
+.skill .level {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 8px 0 0 8px;
+}
+
+/* Skill level widths */
+.level-80 { width: 80%; }
+.level-75 { width: 75%; }
+.level-70 { width: 70%; }
+.level-60 { width: 60%; }
+
+/* Section headers */
+.section-header {
+  margin-top: 0;
+}
+
+/* Gallery Layout - Float Based */
+.gallery {
+  margin-top: 18px;
+}
+
+.gallery::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.gallery img {
+  float: left;
+  width: 30%;
+  margin: 1.5%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  box-sizing: border-box;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Hobbies Layout - Float Based */
+.hobbies-container {
+  margin-top: 18px;
+}
+
+.hobbies-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.hobby {
+  float: left;
+  width: 45%;
+  margin: 2.5%;
+  background: var(--card);
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+  box-sizing: border-box;
+}
+
+.hobby:hover {
+  transform: translateY(-6px);
+}
+
+.hobby img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.hobby h4 {
+  margin: 10px 0 6px;
+  color: var(--accent);
+}
+
+/* FORMS */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+input[type="submit"] {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: var(--accent-dark);
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background: #e1e8ed;
+  margin: 20px 0;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  color: #777;
+  padding: 18px 0;
+  margin-top: 40px;
+  background: #fff;
+  font-size: 0.9em;
+}
